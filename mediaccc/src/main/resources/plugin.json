@@ -1,9 +1,9 @@
 {
   "pluginId": "org.pipepipe.plugin.mediaccc",
   "name": "media.ccc.de",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apiVersion": "1.0",
+  "versionCode": 2,
+  "versionName": "2.0.0",
+  "apiVersion": "2.0",
   "author": "PipePipe",
   "entryClass": "org.pipepipe.plugin.mediaccc.MediaCCCPlugin",
   "legacyServiceId": 2,
