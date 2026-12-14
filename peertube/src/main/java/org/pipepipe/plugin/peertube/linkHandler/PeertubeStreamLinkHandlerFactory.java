@@ -1,7 +1,6 @@
 package org.pipepipe.plugin.peertube.linkHandler;
 
 import org.pipepipe.plugin.peertube.PeertubeService;
-import org.schabi.newpipe.extractor.exceptions.FoundAdException;
 import org.schabi.newpipe.extractor.exceptions.ParsingException;
 import org.schabi.newpipe.extractor.linkhandler.LinkHandlerFactory;
 import org.schabi.newpipe.extractor.utils.Parser;
@@ -45,7 +44,7 @@ public final class PeertubeStreamLinkHandlerFactory extends LinkHandlerFactory {
     }
 
     @Override
-    public boolean onAcceptUrl(final String url) throws FoundAdException {
+    public boolean onAcceptUrl(final String url) {
         if (url.contains("/playlist/")) {
             return false;
         }

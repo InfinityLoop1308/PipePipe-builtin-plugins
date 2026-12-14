@@ -50,11 +50,6 @@ public class MediaCCCLiveStreamKioskExtractor implements StreamInfoItemExtractor
     }
 
     @Override
-    public boolean isAd() throws ParsingException {
-        return false;
-    }
-
-    @Override
     public long getDuration() throws ParsingException {
         return 0;
     }

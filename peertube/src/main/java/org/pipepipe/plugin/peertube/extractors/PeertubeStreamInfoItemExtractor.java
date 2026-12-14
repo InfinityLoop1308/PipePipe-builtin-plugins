@@ -41,11 +41,6 @@ public class PeertubeStreamInfoItemExtractor implements StreamInfoItemExtractor 
     }
 
     @Override
-    public boolean isAd() {
-        return false;
-    }
-
-    @Override
     public long getViewCount() {
         return item.getLong("views");
     }

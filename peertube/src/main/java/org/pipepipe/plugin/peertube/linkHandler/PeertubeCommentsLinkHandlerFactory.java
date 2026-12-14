@@ -3,7 +3,6 @@ package org.pipepipe.plugin.peertube.linkHandler;
 import org.schabi.newpipe.extractor.search.filter.FilterItem;
 
 import org.pipepipe.plugin.peertube.PeertubeService;
-import org.schabi.newpipe.extractor.exceptions.FoundAdException;
 import org.schabi.newpipe.extractor.exceptions.ParsingException;
 import org.schabi.newpipe.extractor.linkhandler.ListLinkHandlerFactory;
 import org.schabi.newpipe.extractor.utils.Utils;
@@ -30,7 +29,7 @@ public final class PeertubeCommentsLinkHandlerFactory extends ListLinkHandlerFac
     }
 
     @Override
-    public boolean onAcceptUrl(final String url) throws FoundAdException {
+    public boolean onAcceptUrl(final String url) {
         try {
             final URL urlObj = Utils.stringToURL(url);
             if (!Utils.isHTTP(urlObj)) {

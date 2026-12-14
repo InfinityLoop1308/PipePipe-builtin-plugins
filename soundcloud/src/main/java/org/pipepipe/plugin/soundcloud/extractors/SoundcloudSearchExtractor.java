@@ -42,14 +42,13 @@ public class SoundcloudSearchExtractor extends SearchExtractor {
     @Nonnull
     @Override
     public InfoItemsPage<InfoItem> getInitialPageInternal() throws IOException, ExtractionException {
-        if (initialSearchObject.getInt(TOTAL_RESULTS) > ITEMS_PER_PAGE) {
-            return new InfoItemsPage<>(
-                    collectItems(initialSearchObject.getArray(COLLECTION)),
-                    getNextPageFromCurrentUrl(getUrl(), currentOffset -> ITEMS_PER_PAGE));
-        } else {
-            return new InfoItemsPage<>(
-                    collectItems(initialSearchObject.getArray(COLLECTION)), null);
+        final JsonArray collection = initialSearchObject.getArray(COLLECTION);
+        if (collection.isEmpty()) {
+            return InfoItemsPage.emptyPage();
         }
+        final Page nextPage = initialSearchObject.getInt(TOTAL_RESULTS) > ITEMS_PER_PAGE
+                ? getNextPageFromCurrentUrl(getUrl(), currentOffset -> ITEMS_PER_PAGE) : null;
+        return new InfoItemsPage<>(collectItems(collection), nextPage);
     }
 
     @Override
@@ -93,10 +92,6 @@ public class SoundcloudSearchExtractor extends SearchExtractor {
             initialSearchObject = JsonParser.object().from(response);
         } catch (final JsonParserException e) {
             throw new ParsingException("Could not parse json response", e);
-        }
-
-        if (initialSearchObject.getArray(COLLECTION).isEmpty()) {
-            throw new SearchExtractor.NothingFoundException("Nothing found");
         }
     }
 

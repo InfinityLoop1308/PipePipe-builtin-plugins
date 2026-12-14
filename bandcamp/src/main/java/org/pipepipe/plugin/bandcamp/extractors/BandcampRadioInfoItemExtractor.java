@@ -89,8 +89,4 @@ public class BandcampRadioInfoItemExtractor implements StreamInfoItemExtractor {
         return false;
     }
 
-    @Override
-    public boolean isAd() {
-        return false;
-    }
 }

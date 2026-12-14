@@ -22,11 +22,6 @@ public class MediaCCCStreamInfoItemExtractor implements StreamInfoItemExtractor 
     }
 
     @Override
-    public boolean isAd() {
-        return false;
-    }
-
-    @Override
     public long getDuration() {
         return event.getInt("length");
     }

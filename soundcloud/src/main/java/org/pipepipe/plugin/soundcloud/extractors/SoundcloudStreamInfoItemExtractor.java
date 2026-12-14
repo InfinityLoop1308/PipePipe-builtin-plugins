@@ -85,8 +85,4 @@ public class SoundcloudStreamInfoItemExtractor implements StreamInfoItemExtracto
         return StreamType.AUDIO_STREAM;
     }
 
-    @Override
-    public boolean isAd() {
-        return false;
-    }
 }

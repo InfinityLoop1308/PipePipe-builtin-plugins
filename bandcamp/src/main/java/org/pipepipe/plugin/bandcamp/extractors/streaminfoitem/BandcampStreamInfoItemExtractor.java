@@ -49,8 +49,4 @@ public abstract class BandcampStreamInfoItemExtractor implements StreamInfoItemE
         return false;
     }
 
-    @Override
-    public boolean isAd() {
-        return false;
-    }
 }
