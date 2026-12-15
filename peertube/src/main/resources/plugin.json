@@ -3,7 +3,7 @@
   "name": "PeerTube",
   "versionCode": 2,
   "versionName": "2.0.0",
-  "apiVersion": "2.0",
+  "apiVersion": "1.3",
   "author": "PipePipe",
   "entryClass": "org.pipepipe.plugin.peertube.PeertubePlugin",
   "legacyServiceId": 3,
