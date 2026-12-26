@@ -15,7 +15,9 @@ These services need people who use them and can keep them working when the site 
 
 ## Writing a new plugin
 
-This repository is only for the built-in services. A new service should be its own plugin:
+This repository is only for the built-in services. To add a new service, create a separate plugin:
+
+- [Plugin guide](https://priveetee.github.io/Docs-PipePipe/plugin-guide/): plan which features to support and learn how PipePipe uses your service’s data
 
 - [PipePipePluginTemplate](https://github.com/InfinityLoop1308/PipePipePluginTemplate): starting point and `plugin.json` reference
 - [awesome-pipepipe-plugins](https://github.com/InfinityLoop1308/awesome-pipepipe-plugins): list users install plugins from
